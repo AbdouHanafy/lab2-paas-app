@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: lab2-paas-app
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: APP_MESSAGE
+        value: "Hello from Render PaaS — II.2421"
